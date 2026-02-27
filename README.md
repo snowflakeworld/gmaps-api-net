@@ -159,7 +159,6 @@ A big thank you to all of our [contributors](https://github.com/ericnewton76/gma
 - [obito1406](https://github.com/obito1406)
 - [pettys](https://github.com/pettys)
 
-Forked from a work originally created by [Luis Farzati](https://github.com/luisfarzati) and incorporating ideas from [Brian Pedersen](https://briancaos.wordpress.com/2009/10/16/google-maps-polyline-encoding-in-c)
 
 ## A note to Contributors
 In order to maintain the project files' formatting, please get the EditorConfig plugin that works with your favorite IDE. Many options available.  
